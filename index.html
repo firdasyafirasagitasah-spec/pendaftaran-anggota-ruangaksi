@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuangAksi | Pendaftaran Anggota</title><link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header><a class="logo" href="#home">
+    <b>RA</b> RuangAksi</a>
+    <button id="menuBtn" aria-label="Buka menu">☰</button>
+    <nav id="nav"><a href="#home">Beranda</a>
+    <a href="#about">Tentang</a>
+    <a href="#activities">Kegiatan</a>
+    <a class="navbtn" href="#register">Daftar Anggota</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div>
+    <small class="eyebrow">ORGANISASI MAHASISWA</small>
+    <h1>Temukan ruang untuk <em>bertumbuh</em> dan berdampak.</h1>
+    <p>RuangAksi adalah wadah mahasiswa untuk belajar, berkolaborasi, mengembangkan potensi, dan memberi kontribusi positif.</p>
+    <a class="btn" href="#register">Gabung Sekarang →</a>
+    <div class="stats"><span><b>Kolaborasi</b><small>Belajar bersama</small></span>
+        <span><b>Pengembangan</b><small>Asah kemampuan</small></span>
+        <span><b>Kontribusi</b><small>Beri dampak</small></span></div></div>
+        <div class="art"><div class="bubble">✦ Ide baru<br><b>dimulai di sini</b></div>
+        <div class="people"><i>●</i><i>●</i><i>●</i>
+            <div>RUANG KOLABORASI</div></div></div>
+        </section>
+
+<section class="section" id="about">
+    <small class="eyebrow">TENTANG KAMI</small>
+    <h2>Bukan sekadar organisasi,<br><em>ini ruang untuk bertumbuh.</em></h2>
+    <div class="aboutgrid">
+        <p>RuangAksi menjadi tempat bagi mahasiswa untuk mengembangkan kemampuan diri, memperluas relasi, dan berkontribusi bagi lingkungan kampus maupun masyarakat.</p>
+        <div class="values"><article><b>01</b><div>
+            <h3>Kolaboratif</h3>
+            <p>Membangun kerja sama dan komunikasi positif.</p></div></article><article><b>02</b>
+                <div>
+                <h3>Progresif</h3>
+                <p>Mendorong anggota terus belajar dan mencoba hal baru.</p></div></article><article><b>03</b>
+                    <div>
+                    <h3>Bermanfaat</h3>
+                    <p>Mengadakan kegiatan yang berdampak bagi sekitar.</p></div></article></div></div>
+                </section>
+
+<section class="section activities" id="activities">
+    <div class="center">
+    <small class="eyebrow">KEGIATAN KAMI</small>
+    <h2>Belajar, berkarya, <em>dan bergerak.</em></h2>
+    <p>Beberapa kegiatan yang dapat diikuti anggota RuangAksi.</p></div>
+    <div class="cards"><article><div class="visual lilac">✧<small>SHARE & LEARN</small></div>
+        <h3>Diskusi & Berbagi Ilmu</h3>
+        <p>Belajar bersama melalui diskusi dan kelas singkat.</p></article><article><div class="visual peach">◎<small>CREATE TOGETHER</small></div>
+        <h3>Proyek Kolaborasi</h3>
+        <p>Mengembangkan ide menjadi karya melalui kerja tim.</p></article><article>
+            <div class="visual mint">♡<small>MAKE AN IMPACT</small></div>
+            <h3>Aksi Sosial</h3>
+            <p>Memberi kontribusi positif bagi kampus dan masyarakat.</p></article></div>
+        </section>
+
+<section class="join" id="register">
+    <div class="jointext"><small class="eyebrow">PENDAFTARAN ANGGOTA BARU</small>
+        <h2>Langkah kecilmu<br>dimulai <em>hari ini.</em></h2>
+        <p>Isi formulir berikut untuk bergabung bersama RuangAksi. Pastikan data yang kamu masukkan sudah benar.</p><p class="note">✦ Terbuka untuk mahasiswa aktif.<br>Siapkan identitas akademik dan ceritakan alasanmu ingin bergabung.</p></div>
+
+<form id="form">
+    <div class="formhead"><div><small class="eyebrow">FORMULIR PENDAFTARAN</small>
+        <h3>Data calon anggota</h3></div><small>* Wajib diisi</small></div>
+
+<div class="two"><label>Nama lengkap *<input id="nama" name="nama" required placeholder="Masukkan nama lengkap"><small class="error" id="namaErr"></small></label><label>NIM *<input id="nim" name="nim" required placeholder="Masukkan NIM"><small class="error" id="nimErr"></small></label></div>
+<label>Email aktif *<input id="email" name="email" type="email" required placeholder="nama@email.com"><small class="error" id="emailErr"></small></label>
+<label>Program studi *<input id="prodi" name="prodi" required placeholder="Contoh: Sistem Informasi"><small class="error" id="prodiErr"></small></label>
+<label>Alasan ingin bergabung *<textarea id="alasan" name="alasan" required rows="4" placeholder="Ceritakan alasan dan hal yang ingin kamu kontribusikan..."></textarea><small class="error" id="alasanErr"></small></label>
+<label class="agree"><input id="setuju" type="checkbox"> Saya memastikan data yang diisi sudah benar.</label><small class="error" id="setujuErr"></small>
+
+<button class="btn submit" type="submit">Kirim Pendaftaran →</button><small class="hint">Data demo disimpan pada browser perangkat ini.</small></form></section>
+<section class="section entries">
+    <div><small class="eyebrow">PENGELOLAAN DATA DEMO</small>
+        <h2>Pendaftaran masuk</h2>
+        <p>Data lokal pada browser ini: <b id="count">0</b> pendaftar.</p></div>
+        <div id="list" class="list">Belum ada pendaftaran pada perangkat ini.</div>
+    </section>
+    
+</main><footer><b>RA RuangAksi</b><span>Ruang tumbuh, ruang berkontribusi.</span><small>© 2026 RuangAksi — Contoh website organisasi mahasiswa.</small></footer>
+<div id="toast" role="status" aria-live="polite"></div><script src="script.js"></script></body></html>
